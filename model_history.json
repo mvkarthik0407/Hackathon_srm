@@ -1,0 +1,38 @@
+{
+  "minimax/minimax-m2.5:free": {
+    "success": 0,
+    "fail": 1,
+    "avg_latency": 5000.0,
+    "calls": 1
+  },
+  "openrouter/free": {
+    "success": 7,
+    "fail": 0,
+    "avg_latency": 13136.261360985893,
+    "calls": 7
+  },
+  "qwen/qwen3-coder:free": {
+    "success": 0,
+    "fail": 1,
+    "avg_latency": 5000.0,
+    "calls": 1
+  },
+  "stepfun/step-3.5-flash:free": {
+    "success": 1,
+    "fail": 0,
+    "avg_latency": 30042.92941093445,
+    "calls": 1
+  },
+  "liquid/lfm-2.5-1.2b-instruct:free": {
+    "success": 1,
+    "fail": 0,
+    "avg_latency": 2544.611692428589,
+    "calls": 1
+  },
+  "liquid/lfm-2.5-1.2b-thinking:free": {
+    "success": 1,
+    "fail": 0,
+    "avg_latency": 27870.22113800049,
+    "calls": 1
+  }
+}
